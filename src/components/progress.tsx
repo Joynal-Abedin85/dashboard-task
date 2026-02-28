@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 export default function Progress() {
   return (
-    <div className="bg-white p-6 rounded-xl shadow-[0px_10px_30px_rgba(0,0,0,0.06)]">
+    <div className=" p-6  rounded-xl ">
       <h3 className="font-semibold mb-6">Project Progress</h3>
 
       <div className="flex justify-center">

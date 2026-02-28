@@ -2,7 +2,7 @@ import { FiVideo } from "react-icons/fi";
 
 export default function Reminders() {
   return (
-    <div className="bg-white p-6 text-xl rounded-xl shadow-[0px_10px_30px_rgba(0,0,0,0.06)]">
+    <div className="   p-6 text-xl rounded-xl ">
       <h3 className="font-semibold mb-4">Reminders</h3>
 
       <h4 className="font-semibold text-green-900 text-2xl">
