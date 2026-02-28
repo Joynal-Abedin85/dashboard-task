@@ -15,7 +15,7 @@ const data = [
 export default function AnalyticsChart() {
   return (
     <div className="bg-white p-6 rounded-2xl shadow-[0_15px_40px_rgba(0,0,0,0.06)]">
-      <h3 className="font-semibold text-gray-700 mb-4">Project Analytics</h3>
+      <h3 className="font-semibold text-xl text-gray-700 mb-4">Project Analytics</h3>
 
       <ResponsiveContainer width="100%" height={200}>
         <BarChart data={data}>

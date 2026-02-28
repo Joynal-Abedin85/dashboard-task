@@ -9,7 +9,7 @@ const projects = [
 export default function Projects() {
   return (
     <div className="bg-white p-6 rounded-xl shadow-[0px_10px_30px_rgba(0,0,0,0.06)]">
-      <h3 className="font-semibold mb-4">Project</h3>
+      <h3 className="font-semibold text-xl mb-4">Project</h3>
 
       <div className="space-y-3">
         {projects.map((p, i) => (

@@ -18,19 +18,19 @@ export default function Dashboard() {
 
         <div className="mb-6">
           <div className="flex items-center justify-between">
-            <h1 className="text-2xl font-bold text-gray-800">Dashboard</h1>
+            <h1 className="text-3xl font-bold text-gray-800">Dashboard</h1>
 
             <div className="flex gap-3">
               <button
-                className="px-4 py-2 rounded-lg text-white font-medium
-          bg-gradient-to-b from-green-500 to-green-700
-          hover:from-green-600 hover:to-green-800
-          transition shadow"
+                className="px-4 py-2 rounded-lg text-white font-bold
+          bg-gradient-to-b from-green-900 to-green-700
+          hover:from-green-950 hover:to-green-900
+          transition shadow cursor-pointer"
               >
-                Add Project
+                + Add Project
               </button>
 
-              <button className="px-4 py-2 border border-green-600 text-green-700 rounded-lg font-medium hover:bg-green-50 transition">
+              <button className="px-4 cursor-pointer py-2 border border-green-600 text-green-700 rounded-lg font-medium hover:bg-green-50 transition">
                 Import Data
               </button>
             </div>
