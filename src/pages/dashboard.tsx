@@ -43,33 +43,31 @@ export default function Dashboard() {
         </div>
 
         <StatsCards />
-<div className="grid grid-cols-12 grid-rows-6 gap-6 h-[90vh]">
+        <div className="grid grid-cols-12 grid-rows-6 gap-6 h-[90vh]">
+          <div className="col-span-6 row-span-3 bg-white rounded-xl shadow">
+            <AnalyticsChart />
+          </div>
 
-  <div className="col-span-6 row-span-3 bg-white rounded-xl shadow">
-    <AnalyticsChart />
-  </div>
+          <div className="col-span-3 row-span-3 bg-white rounded-xl shadow">
+            <Reminders />
+          </div>
 
-  <div className="col-span-3 row-span-3 bg-white rounded-xl shadow">
-    <Reminders />
-  </div>
+          <div className="col-span-3 row-span-4 bg-white rounded-xl shadow">
+            <Projects />
+          </div>
 
-  <div className="col-span-3 row-span-4 bg-white rounded-xl shadow">
-    <Projects />
-  </div>
+          <div className="col-span-5 row-span-3 bg-white rounded-xl shadow">
+            <Team />
+          </div>
 
-  <div className="col-span-5 row-span-3 bg-white rounded-xl shadow">
-    <Team />
-  </div>
+          <div className="col-span-4 row-span-3 bg-white rounded-xl shadow">
+            <Progress />
+          </div>
 
-  <div className="col-span-4 row-span-3 bg-white rounded-xl shadow">
-    <Progress />
-  </div>
-
-  <div className="col-span-3 row-span-2 bg-white rounded-xl shadow">
-    <TimeTracker />
-  </div>
-
-</div>
+          <div className="col-span-3 row-span-2 bg-white rounded-xl shadow">
+            <TimeTracker />
+          </div>
+        </div>
       </div>
     </div>
   );

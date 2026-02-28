@@ -1,6 +1,19 @@
 import { LayoutDashboard, ListTodo, Calendar, BarChart2, Users, Settings, HelpCircle, LogOut } from "lucide-react";
-
+import { useNavigate } from "react-router-dom";
 const Sidebar = () => {
+    const navigate = useNavigate(); // for redirecting after logout
+
+  const handleLogout = () => {
+    // 1. Remove token or user data from storage
+    localStorage.removeItem("token"); // or whatever key you use
+    sessionStorage.removeItem("user");
+
+    // 2. Optional: Clear any global state or context here
+
+    // 3. Redirect to login page
+    navigate("/"); 
+  };
+
 
   return (
     <div className="w-64 h-screen bg-white p-6 flex flex-col justify-between shadow">
@@ -70,10 +83,13 @@ const Sidebar = () => {
             Help
           </li>
 
-          <li className="flex items-center gap-3 text-gray-500">
-            <LogOut size={18}/>
-            Logout
-          </li>
+    <li 
+      className="flex items-center gap-3 text-gray-500 cursor-pointer hover:text-red-500"
+      onClick={handleLogout}
+    >
+      <LogOut size={18}/>
+      Logout
+    </li>
 
         </ul>
 

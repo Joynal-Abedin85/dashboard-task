@@ -1,6 +1,5 @@
 import { Routes,Route } from "react-router-dom";
 import Login from "./pages/login";
-import PrivateRoute from "./routes/privateroute";
 import Dashboard from "./pages/dashboard";
 
 
